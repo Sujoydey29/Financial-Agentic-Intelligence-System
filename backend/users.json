@@ -1,0 +1,12 @@
+{
+  "1": {
+    "id": "1",
+    "username": "sujoy",
+    "email": "sujoydey043@gmail.com",
+    "hashed_password": "$2b$12$mFgr2BPLbhzxPf2xP3pQCeMtPtRxXzpzmm421K/AF6371CRDp.vbC",
+    "full_name": "",
+    "is_active": true,
+    "role": "analyst",
+    "created_at": "2025-11-25T08:53:23.738181"
+  }
+}
